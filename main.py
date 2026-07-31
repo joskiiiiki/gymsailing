@@ -6,7 +6,6 @@ from typing import Any
 import dill
 import gymnasium as gym
 import gym_sailing
-import numpy.typing as npt
 import numpy as np
 
 
@@ -19,7 +18,7 @@ class Model:
     visits: defaultdict
     lr0: float
     lr_min: float
-    scales: npt.NDArray = 1.0 / np.array(
+    scales: np.ndarray = 1.0 / np.array(
             [
                 2,
                 3.14159265 / 6,
@@ -29,10 +28,10 @@ class Model:
             ]
         )
 
-    def r(self, i: npt.NDArray) -> tuple:
+    def r(self, i: np.ndarray) -> tuple:
         return tuple(self.rescale(i).astype(np.int64).tolist())
 
-    def rescale(self, i: npt.NDArray) -> npt.NDArray:
+    def rescale(self, i: np.ndarray) -> np.ndarray:
         i = np.delete(i, 2)
         # floor (rather than truncate-toward-zero) so every bin has the
         # same width, including the one straddling zero

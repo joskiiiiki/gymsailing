@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(nix eval *)",
+      "Bash(nix-instantiate shell.nix)",
+      "Bash(nix-build *)"
+    ]
+  }
+}
