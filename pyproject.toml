@@ -1,0 +1,13 @@
+[tool.ruff]
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.marimo.language_servers.ty]
+enabled = true
+path = "/nix/store/nwnwcq0s7cdi90wp4x5nzin9zb1zrm3g-ty-0.0.26/bin/ty"
+
+[tool.marimo.language_servers.ruff]
+enabled = true
+path = "/nix/store/rbjffacpx1pvc79rsvl7l05c3230q06z-ruff-0.15.7/bin/ruff"
