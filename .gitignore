@@ -221,6 +221,3 @@ __marimo__/
 .streamlit/secrets.toml
 
 *.dill
-*.csv
-*.png
-*.svg
